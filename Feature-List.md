@@ -15,5 +15,4 @@
 
 ## Diagnosis
 - Logged in Healthcare professionals are able to view any patient card, review it and leave a comment or a diagnosis.
-- Unfollowed users photos are removed from feed. 
 
