@@ -17,6 +17,3 @@
 - Logged in Healthcare professionals are able to view any patient card, review it and leave a comment or a diagnosis.
 - Unfollowed users photos are removed from feed. 
 
-## Explore Page
-- Users can go to a page that shows a gallery of posts and click a photo to go to its individual post.
-
